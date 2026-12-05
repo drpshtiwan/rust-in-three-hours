@@ -3,6 +3,8 @@
 A short book that teaches Rust to PHP and Laravel developers, using one running
 example: a small football matches API.
 
+<a href="rust-in-three-hours.pdf"><img src="cover.png" alt="Book cover: Rust in Three Hours, for Laravel Developers" width="320"></a>
+
 **[Download the PDF](rust-in-three-hours.pdf)**
 
 ## The examples
