@@ -1,0 +1,16 @@
+[Unit]
+Description=Matches API
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/srv/matches-api
+EnvironmentFile=/srv/matches-api/.env
+ExecStart=/srv/matches-api/bin/matches_api
+Restart=always
+RestartSec=2
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target
